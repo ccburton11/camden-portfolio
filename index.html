@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Camden Hanzlick-Burton — Learning Product Leader | EdTech</title>
+<title>Camden Hanzlick-Burton — Learning product leader | EdTech</title>
 <meta name="description" content="Camden Hanzlick-Burton is a learning scientist and PMP-certified learning product leader in EdTech — AI in education, learning experience design, and professional learning that actually changes practice.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Roboto+Slab:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <script crossorigin src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
 <script crossorigin src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
 <script crossorigin src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.5/babel.min.js"></script>
@@ -41,8 +41,8 @@
   --border:      #E4E4E4;
   --border-light:#F0F0F0;
 
-  --font-serif: 'Roboto Slab', Georgia, serif;
-  --font-sans:  'DM Sans', system-ui, sans-serif;
+  --font-serif: 'Hanken Grotesk', Futura, sans-serif;
+  --font-sans:  'Hanken Grotesk', Futura, sans-serif;
 
   --display:    clamp(2.5rem, 5.5vw, 4rem);
   --h1:         clamp(2rem, 4vw, 3rem);
@@ -173,10 +173,10 @@ function Nav() {
       <div className="stripe" />
       <nav style={{ position: 'sticky', top: 0, zIndex: 100, background: scrolled ? 'rgba(255,255,255,0.97)' : '#fff', backdropFilter: scrolled ? 'blur(12px)' : 'none', boxShadow: scrolled ? 'var(--shadow-nav)' : 'none', borderBottom: scrolled ? '1px solid var(--border-light)' : 'none', transition: 'box-shadow var(--base-ease)' }}>
         <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', padding: '0 var(--px)', height: 'var(--nav-h)', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '24px' }}>
-          <a href="#" style={{ fontFamily: 'var(--font-serif)', fontWeight: 800, fontSize: '1.25rem', color: 'var(--teal-deeper)', letterSpacing: '-0.01em' }}>Camden Hanzlick-Burton</a>
+          <a href="#" style={{ fontFamily: 'var(--font-serif)', fontWeight: 700, fontSize: '1.25rem', color: 'var(--teal-deeper)', letterSpacing: '-0.01em' }}>Camden Hanzlick-Burton</a>
           <div style={{ display: 'flex', alignItems: 'center', gap: '28px' }}>
             <div className="nav-links" style={{ display: 'flex', alignItems: 'center', gap: '28px' }}>
-              {[['Work','#work'],['Professional Learning','#pl'],['Apps','#apps'],['About','#about'],['Publications','#publications']].map(([l,h]) => (
+              {[['Work','#work'],['Professional learning','#pl'],['Apps','#apps'],['About','#about'],['Publications','#publications']].map(([l,h]) => (
                 <a key={h} href={h} style={{ fontFamily: 'var(--font-sans)', fontSize: '0.9375rem', color: 'var(--ink-muted)', fontWeight: 500, transition: 'color var(--fast)' }}>{l}</a>
               ))}
             </div>
@@ -194,10 +194,10 @@ function Hero() {
     <section style={{ padding: 'clamp(64px,10vw,120px) var(--px) clamp(40px,6vw,64px)', maxWidth: 'var(--max-w)', margin: '0 auto' }}>
       <div className="hero-grid" style={{ display: 'flex', gap: '56px', alignItems: 'center' }}>
         <div style={{ flex: '1 1 480px', minWidth: 0 }}>
-          <h1 style={{ fontFamily: 'var(--font-serif)', fontWeight: 800, fontSize: 'var(--display)', lineHeight: 1.08, letterSpacing: '-0.025em', color: 'var(--ink)', marginBottom: '4px' }}>
+          <h1 style={{ fontFamily: 'var(--font-serif)', fontWeight: 700, fontSize: 'var(--display)', lineHeight: 1.08, letterSpacing: '-0.025em', color: 'var(--ink)', marginBottom: '4px' }}>
             Hi, I'm Camden.
           </h1>
-          <div style={{ fontFamily: 'var(--font-serif)', fontWeight: 800, fontSize: 'calc(var(--display) * 0.55)', lineHeight: 1.15, letterSpacing: '-0.025em', color: 'var(--teal-dark)', marginBottom: '28px' }}>
+          <div style={{ fontFamily: 'var(--font-serif)', fontWeight: 700, fontSize: 'calc(var(--display) * 0.55)', lineHeight: 1.15, letterSpacing: '-0.025em', color: 'var(--teal-dark)', marginBottom: '28px' }}>
            Teacher to team leader. Let's build!  
           </div>
           <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--lg)', lineHeight: 1.75, color: 'var(--ink-muted)', maxWidth: '620px', marginBottom: '44px', fontWeight: 300 }}>
@@ -237,7 +237,7 @@ function ProofStrip() {
         {STATS.map((s, i) => (
           <div key={i} style={{ background: 'var(--gray-50)', border: '1px solid var(--border-light)', borderRadius: 'var(--r-lg)', padding: '22px 20px' }}>
             <div style={{ width: '28px', height: '4px', background: s.color, borderRadius: '2px', marginBottom: '12px' }} />
-            <div style={{ fontFamily: 'var(--font-serif)', fontWeight: 800, fontSize: '2rem', lineHeight: 1.1, color: 'var(--ink)', marginBottom: '6px' }}>{s.n}</div>
+            <div style={{ fontFamily: 'var(--font-serif)', fontWeight: 700, fontSize: '2rem', lineHeight: 1.1, color: 'var(--ink)', marginBottom: '6px' }}>{s.n}</div>
             <div style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--xs)', lineHeight: 1.5, color: 'var(--ink-muted)' }}>{s.label}</div>
           </div>
         ))}
@@ -251,13 +251,13 @@ function POVSection() {
   return (
     <div style={{ borderTop: '1px solid var(--border-light)', borderBottom: '1px solid var(--border-light)' }}>
       <div className="section" style={{ paddingTop: 'clamp(48px,7vw,72px)', paddingBottom: 'clamp(48px,7vw,72px)' }}>
-        <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--xs)', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.1em', color: 'var(--purple)', marginBottom: '10px' }}>What I think</p>
-        <h2 style={{ fontFamily: 'var(--font-serif)', fontWeight: 800, fontSize: 'var(--h2)', letterSpacing: '-0.02em', color: 'var(--ink)', lineHeight: 1.15, marginBottom: '24px', maxWidth: '720px' }}>
+        <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', fontWeight: 700, letterSpacing: '0.01em', color: 'var(--purple)', marginBottom: '10px' }}>What I think</p>
+        <h2 style={{ fontFamily: 'var(--font-serif)', fontWeight: 700, fontSize: 'var(--h2)', letterSpacing: '-0.02em', color: 'var(--ink)', lineHeight: 1.15, marginBottom: '24px', maxWidth: '720px' }}>
           Education keeps looking for technology to solve its problems. We're asking the wrong questions.
         </h2>
         <div style={{ maxWidth: '720px', display: 'flex', flexDirection: 'column', gap: '16px' }}>
           <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--lg)', lineHeight: 1.75, color: 'var(--ink-muted)', fontWeight: 300 }}>
-            First it was bridging the digital divide — getting devices and access to the students who needed them most, and helping teachers and school leaders actually use that access well. Then it was screen time and digital wellness. Now it's AI, and we're back to the same worry: what is this technology doing to kids.
+            First it was bridging the digital divide — getting devices and access to the students who needed them most, and helping teachers and school leaders actually use that access well. Then it was screen time and digital wellness. Now it's AI, and we're back to the same worry: what is this technology doing to kids?
           </p>
           <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--lg)', lineHeight: 1.75, color: 'var(--ink-muted)' }}>
             But the question hasn't actually changed: what do learning experiences need to look like so students are prepared — mentally, physically, emotionally — for life after school? What would schools and education products look like if they worked for every student regardless of zip code, from a household of two to a public school system serving millions?
@@ -277,7 +277,7 @@ function POVSection() {
 /* ── Case studies ──────────────────────────────── */
 const PROJECTS = [
   {
-    title: 'Rebuilding the team, then the program',
+    title: 'Rebuilding a team',
     org: 'Digital Promise',
     description: "When I joined, the team's job was maintaining a program — running one-off learning experiences for educators in the network with no real throughline between them. I was brought in to build something bigger: a team, and a program, that actually held together.",
     tags: ['Org transformation', 'Team building', 'Adult learning design', 'Roadmap & process'],
@@ -287,7 +287,7 @@ const PROJECTS = [
     ],
   },
   {
-    title: 'Staying ahead of AI in education, on purpose',
+    title: 'Staying ahead of AI in education',
     org: 'Digital Promise',
     description: "Ongoing practice of turning fast-moving AI research into role-differentiated learning for teachers, coaches, and school leaders across a 500+ school network.",
     tags: ['AI literacy', 'Practitioner + product', 'LLM tools', 'Ongoing practice'],
@@ -298,13 +298,13 @@ const PROJECTS = [
     ],
   },
   {
-    title: 'The Evidence of Learning framework: examining how PL moves practice',
+    title: 'The evidence of learning framework: examining how PL moves practice',
     org: 'Digital Promise',
     description: 'Replaced self-reported surveys with a measurement system that triangulates three kinds of evidence — 80% team adoption in year one.',
     tags: ['Product analytics', 'Outcome measurement', 'Org adoption'],
     detail: [
       ['The problem', "We didn't have a good way to know whether professional learning was actually making a positive impact — just self-reported surveys, but not whether it changed."],
-      ['Building a measurement system', "My team worked across multiple teams to validate self-efficacy surveys. We conducted artifact review, where teachers and coaches submitted authentic evidence — such as from a PD session, a coaching call — and we assessed against it. We also conducted live observatio sessions: watching coaches and principals in practice."],
+      ['Building a measurement system', "My team worked across multiple teams to validate self-efficacy surveys. We conducted artifact review, where teachers and coaches submitted authentic evidence — such as from a PD session, a coaching call — and we assessed against it. We also conducted live observation sessions: watching coaches and principals in practice."],
       ['The result', "Put together, we better created a real picture of whether practice changed, not just whether people said it did. 80% of the team adopted it in year 1."],
     ],
   },
@@ -314,7 +314,7 @@ const PROJECTS = [
     description: 'Hummingbird and micro:bit making-and-coding kits into 180 schools, annotated against our own computational-thinking and AI-literacy frameworks.',
     tags: ['Program delivery', 'Vendor management', 'PMP', 'Curriculum design'],
     detail: [
-      ['What we were solving for', "Bringing hands-on making-and-coding hardware into schools in a way that worked with instructional systems a school already had setup — a supplement if they had a makerspace or robotics program, or a stand-alone core experience if they didn't."],
+      ['What we were solving for', "Bringing hands-on making-and-coding hardware into schools in a way that worked with instructional systems a school already had set up — a supplement if they had a makerspace or robotics program, or a stand-alone core experience if they didn't."],
       ['How it came together', "I led a team that annotated the vendor's curriculum against our own computational-thinking and AI-literacy frameworks, so schools got more than a kit — they got a way to teach the thinking behind it. I owned the project end to end and coordinated closely with the vendor to customize curriculum and training for our schools."],
       ['The result', 'Every deadline hit, on budget, across all 120+ schools.'],
     ],
@@ -340,7 +340,7 @@ const PROJECTS = [
     ],
   },
   {
-    title: 'Future Ready Student Convening',
+    title: 'Future ready student convening',
     org: 'Digital Promise',
     description: 'A capstone experience and student-led convening where students designed a prototype that mattered to their own community and presented it to school and community leaders.',
     tags: ['0–1 product', 'Student voice', 'Convening design'],
@@ -366,13 +366,13 @@ function ProjectCard({ project, colorIdx }) {
           {project.tags.map((t, i) => <Chip key={i} color={dark} bgColor={pale}>{t}</Chip>)}
         </div>
         <div style={{ fontFamily: 'var(--font-serif)', fontWeight: 700, fontSize: 'var(--h3)', lineHeight: 1.3, color: 'var(--ink)' }}>{project.title}</div>
-        <div style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--xs)', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.06em', color: dark }}>{project.org}</div>
+        <div style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--xs)', fontWeight: 600, letterSpacing: '0.01em', color: dark }}>{project.org}</div>
         <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', lineHeight: 1.65, color: 'var(--ink-muted)', margin: 0 }}>{project.description}</p>
         {open && (
           <div style={{ borderTop: '1px solid var(--border-light)', paddingTop: '14px', display: 'flex', flexDirection: 'column', gap: '12px' }}>
             {project.detail.map(([h, body], i) => (
               <div key={i}>
-                <div style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--xs)', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.08em', color: dark, marginBottom: '3px' }}>{h}</div>
+                <div style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--xs)', fontWeight: 700, letterSpacing: '0.01em', color: dark, marginBottom: '3px' }}>{h}</div>
                 <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', lineHeight: 1.65, color: 'var(--ink-muted)', margin: 0 }}>{body}</p>
               </div>
             ))}
@@ -392,11 +392,11 @@ function WorkSection() {
     <div id="work" style={{ borderTop: '1px solid var(--border-light)', borderBottom: '1px solid var(--border-light)', background: 'var(--gray-50)' }}>
       <div className="section">
         <div style={{ marginBottom: '16px' }}>
-          <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--xs)', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.1em', color: 'var(--coral)', marginBottom: '10px' }}>Selected work</p>
-          <h2 style={{ fontFamily: 'var(--font-serif)', fontWeight: 800, fontSize: 'var(--h1)', lineHeight: 1.15, letterSpacing: '-0.02em', color: 'var(--ink)' }}>Learning products.</h2>
+          <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', fontWeight: 700, letterSpacing: '0.01em', color: 'var(--coral)', marginBottom: '10px' }}>Selected work</p>
+          <h2 style={{ fontFamily: 'var(--font-serif)', fontWeight: 700, fontSize: 'var(--h1)', lineHeight: 1.15, letterSpacing: '-0.02em', color: 'var(--ink)' }}>Learning products.</h2>
         </div>
         <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--base)', lineHeight: 1.7, color: 'var(--ink-muted)', maxWidth: '640px', marginBottom: '36px' }}>
-          I like to sit where research, strategy, and rapid prototyping meet. Whether it's developing the strategy, coordinating budgets, digging through research, I love working from the very nascent insights to building something that scales across a network. I love working with people, who are our most important asset in the work, and it's through building strong relationships and in collaboration that the following great work has arisen.
+          I like to sit where research, strategy, and rapid prototyping meet. Whether it's developing the strategy, coordinating budgets, digging through research, I love working from the very nascent insights to building something that scales across a network. I love working with people — who I believe are our most important asset in the work — and it's through building strong relationships and in collaboration that the following great work has arisen.
         </p>
         <div className="projects-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill,minmax(320px,1fr))', gap: '24px', alignItems: 'start' }}>
           {PROJECTS.map((p, i) => <ProjectCard key={p.title} project={p} colorIdx={i} />)}
@@ -416,22 +416,22 @@ const PL_SHOTS = [
   {
     img: 'assets/ai-essentials-title.png',
     caption: 'Helping educators think about the risks and opportunities of teaching with AI',
-    course: 'AI for Teacgers',
+    course: 'AI for teachers',
   },
   {
     img: 'assets/ai-essentials-activity.png',
     caption: 'A professional course around teaching with AI',
-    course: 'AI Essentials for Educators',
+    course: 'AI essentials for educators',
   },
   {
     img: 'assets/groupwork-title.png',
     caption: 'A full 3-day professional course around equitable group work',
-    course: 'Equitable Groupwork',
+    course: 'Equitable groupwork',
   },
   {
     img: 'assets/groupwork-agenda.png',
     caption: 'Session agenda: status, equity, and assigning competence',
-    course: 'Equitable Groupwork',
+    course: 'Equitable groupwork',
   },
   {
     img: 'assets/presenting.jpg',
@@ -449,7 +449,7 @@ function PLShotCard({ shot, colorIdx }) {
         <img src={shot.img} alt={shot.caption} style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
       </div>
       <div style={{ padding: '14px 16px' }}>
-        <div style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--xs)', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.06em', color: dark, marginBottom: '4px' }}>{shot.course}</div>
+        <div style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--xs)', fontWeight: 700, letterSpacing: '0.01em', color: dark, marginBottom: '4px' }}>{shot.course}</div>
         <div style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', color: 'var(--ink-muted)', lineHeight: 1.5 }}>{shot.caption}</div>
       </div>
     </div>
@@ -463,8 +463,8 @@ function PLSection() {
     <div id="pl" style={{ borderBottom: '1px solid var(--border-light)', position: 'relative' }}>
       <div className="section">
         <div style={{ marginBottom: '16px' }}>
-          <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--xs)', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.1em', color: 'var(--pink)', marginBottom: '10px' }}>Professional learning</p>
-          <h2 style={{ fontFamily: 'var(--font-serif)', fontWeight: 800, fontSize: 'var(--h1)', lineHeight: 1.15, letterSpacing: '-0.02em', color: 'var(--ink)' }}>Sessions I've designed and led.</h2>
+          <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', fontWeight: 700, letterSpacing: '0.01em', color: 'var(--pink)', marginBottom: '10px' }}>Professional learning</p>
+          <h2 style={{ fontFamily: 'var(--font-serif)', fontWeight: 700, fontSize: 'var(--h1)', lineHeight: 1.15, letterSpacing: '-0.02em', color: 'var(--ink)' }}>Sessions I've designed and led.</h2>
         </div>
         <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--base)', lineHeight: 1.7, color: 'var(--ink-muted)', maxWidth: '640px', marginBottom: '36px' }}>
           A few snapshots from courses and sessions I've built and led.
@@ -502,21 +502,21 @@ function PLSection() {
 /* ── Apps I've built ───────────────────────────── */
 const APPS = [
   {
-    title: 'Random Group Generator',
+    title: 'Random group generator',
     description: 'Paste a class roster and get random, evenly sized groups. Students flagged with the same code are never placed together. A web rebuild of a Python script I wrote at a Code Camp in 2014.',
     tags: ['Classroom tool', 'JavaScript', 'Privacy-first'],
     live: 'https://ccburton11.github.io/random-group-generator/',
     code: 'https://github.com/ccburton11/random-group-generator',
   },
   {
-    title: "That's What's Made",
+    title: "That's what's made",
     description: "A party game for any number of players: watch a muted, random clip from a How It's Made compilation and shout out what's being manufactured. First to the target score wins.",
     tags: ['Game', 'YouTube API', 'Multiplayer'],
     live: 'https://ccburton11.github.io/thats-whats-made/',
     code: 'https://github.com/ccburton11/thats-whats-made',
   },
   {
-    title: 'Game Night Buzzer',
+    title: 'Game night buzzer',
     description: 'A phone buzzer for trivia nights, with a host view, team colors, and live scores.',
     tags: ['Game', 'Mobile web'],
     live: 'https://ccburton11.github.io/fun-projects/game-night-buzzer/',
@@ -553,8 +553,8 @@ function AppsSection() {
     <div id="apps" style={{ borderBottom: '1px solid var(--border-light)', background: 'var(--gray-50)' }}>
       <div className="section">
         <div style={{ marginBottom: '16px' }}>
-          <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--xs)', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.1em', color: 'var(--orange-dark)', marginBottom: '10px' }}>Side projects</p>
-          <h2 style={{ fontFamily: 'var(--font-serif)', fontWeight: 800, fontSize: 'var(--h1)', lineHeight: 1.15, letterSpacing: '-0.02em', color: 'var(--ink)' }}>Apps I've built.</h2>
+          <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', fontWeight: 700, letterSpacing: '0.01em', color: 'var(--orange-dark)', marginBottom: '10px' }}>Side projects</p>
+          <h2 style={{ fontFamily: 'var(--font-serif)', fontWeight: 700, fontSize: 'var(--h1)', lineHeight: 1.15, letterSpacing: '-0.02em', color: 'var(--ink)' }}>Apps I've built.</h2>
         </div>
         <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--base)', lineHeight: 1.7, color: 'var(--ink-muted)', maxWidth: '640px', marginBottom: '36px' }}>
           Small, working tools and games I build for classrooms and game nights. Each one is live and the code is open.
@@ -581,16 +581,16 @@ function AboutSection() {
       <div className="section">
         <div className="about-grid" style={{ display: 'flex', gap: '64px', flexWrap: 'wrap', alignItems: 'flex-start' }}>
           <div style={{ flex: '1 1 340px', minWidth: 0 }}>
-            <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--xs)', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.1em', color: 'var(--yellow)', marginBottom: '14px' }}>About</p>
-            <h2 style={{ fontFamily: 'var(--font-serif)', fontWeight: 800, fontSize: 'var(--h1)', lineHeight: 1.15, letterSpacing: '-0.02em', color: '#fff', marginBottom: '24px' }}>I like to build for where we're going, not where we are</h2>
+            <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', fontWeight: 700, letterSpacing: '0.01em', color: 'var(--yellow)', marginBottom: '14px' }}>About</p>
+            <h2 style={{ fontFamily: 'var(--font-serif)', fontWeight: 700, fontSize: 'var(--h1)', lineHeight: 1.15, letterSpacing: '-0.02em', color: '#fff', marginBottom: '24px' }}>I like to build for where we're going, not where we are</h2>
             <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--lg)', lineHeight: 1.75, color: 'rgba(255,255,255,0.85)', marginBottom: '18px', fontWeight: 300 }}>
-              I started as a classroom teacher, teaching STEM in a large, suburban public school district. Feeling like I was missing working with students at the margins, I became a founding teacher at a brand-new charter school in Seattle, in an incredibly diverse building.  From there I was a founding member of our network's Learning Experience Team, helping build sustainable, personalized learning for every school in the network. Along the way, I've written curriculum for small EdTech companies to large textbook publishers. I've had the chance to hone my design and leadership skills across many organizations. At Digital Promise, I've had the opportunity to both coach principals, teachers, and school leaders directly, and now I get to lead a team developing innovative products. I believe every step along my journey has helped ground me as a learner-centered practitioner, someone who always brings those we're designing for into the room.
+              I started as a classroom teacher, teaching STEM in a large, suburban public school district. Feeling like I was missing working with students at the margins, I became a founding teacher at a brand-new charter school in Seattle, with an incredibly diverse team of educators, leaders, and students.  From there I was a founding member of our network's Learning Experience Team, helping build sustainable, personalized learning for every school in the network. Along the way, I've written curriculum for small EdTech companies to large textbook publishers. I've had the chance to hone my design and leadership skills across many organizations. At Digital Promise, I've had the opportunity to both coach principals, teachers, and school leaders directly, and now I get to lead a team developing innovative products. I believe every step along my journey has helped ground me as a learner-centered practitioner, someone who always brings those we're designing for into the room.
             </p>
             <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--base)', lineHeight: 1.75, color: 'rgba(255,255,255,0.7)', marginBottom: '18px' }}>
-             Recently, I've helped build and lead product teams that develop innovative products and services for a program that reaches 500+ schools. Since I joined, we've shipped work that's reached over 200,000 students in Title I schools. I'm proud to lead an incredibly passionate and agile team that navigates across multiple program budgets, stakeholders, and deliverables. I enjoy working on the ground, that includes going deep into roadmap planning, but I also enjoy stepping into larger conversation about where our field is headed.
+             Recently, I've helped build and lead product teams that develop innovative products and services for a program that reaches 500+ schools. Since I joined, we've shipped work that's reached over 200,000 students in Title I schools. I'm proud to lead an incredibly passionate and agile team that navigates across multiple program budgets, stakeholders, and deliverables. I enjoy working on the ground, that includes going deep into roadmap planning, but I also enjoy stepping into larger conversations about where our field is headed.
             </p>
             <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--base)', lineHeight: 1.75, color: 'rgba(255,255,255,0.7)', marginBottom: '18px' }}>
-              What I'm actually good at, more than any single product, is figuring out what matters most and getting a room to agree on it — reading how a decision is going to land with the people affected by it, and asking the right questions. I am a people-first individual, anyone who has ever known me knows I love to connect with people and a put an incredibly high emphasis on relationships. I make sure the people I work with and lead have the tools, knowledge, and capacity to perform at their very best - it's a proven way that leads to the best product.
+              What I believe I'm best at, more than any single product, is figuring out what matters most and building consensus. I'm great at reading how other stakeholders (internal and external) are feeling and can help ask the right questions that keep us moving forward. I am a people-first individual, anyone who has ever known me knows I love to connect with people and I put an incredibly high emphasis on relationships. I make sure the people I work with and lead have the tools, knowledge, and capacity to perform at their very best - it's a proven way that leads to the best product.
             </p>
             <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--base)', lineHeight: 1.75, color: 'rgba(255,255,255,0.7)', marginBottom: '36px' }}>
               On the side...I also host a science podcast — <a href="https://open.spotify.com/show/3gMGvrPmR1gBlFySwXg9vX" target="_blank" rel="noopener" style={{ color: 'var(--yellow)', fontWeight: 600, textDecoration: 'none', borderBottom: '1px solid rgba(255, 214, 0, 0.4)' }}>Don't Pee on Your Leg and Other Scientific Misconceptions</a> and I'm a professional improv comedian! I believe both have made me a great communicator, designer, and have helped me live out my life-long core value: always be learning! 
@@ -605,7 +605,7 @@ function AboutSection() {
             {skills.map((s, i) => (
               <div key={s.label} style={{ background: 'rgba(255,255,255,0.07)', borderRadius: 'var(--r-lg)', padding: '20px', border: '1px solid rgba(255,255,255,0.12)', backdropFilter: 'blur(4px)', gridColumn: i === skills.length - 1 ? '1 / -1' : 'auto' }}>
                 <div style={{ width: '28px', height: '4px', background: s.color, borderRadius: '2px', marginBottom: '14px' }} />
-                <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: '1rem', fontWeight: 600, color: '#fff', marginBottom: '7px', lineHeight: 1.3 }}>{s.label}</h3>
+                <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: '1rem', fontWeight: 700, color: '#fff', marginBottom: '7px', lineHeight: 1.3 }}>{s.label}</h3>
                 <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', color: 'rgba(255,255,255,0.6)', margin: 0, lineHeight: 1.6 }}>{s.desc}</p>
               </div>
             ))}
@@ -626,7 +626,7 @@ function CredStrip() {
   return (
     <div style={{ borderBottom: '1px solid var(--border-light)' }}>
       <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', padding: 'clamp(28px,4vw,40px) var(--px)', display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '12px 28px' }}>
-        <span style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--xs)', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.1em', color: 'var(--ink-faint)' }}>Work with</span>
+        <span style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', fontWeight: 700, letterSpacing: '0.01em', color: 'var(--ink-faint)' }}>Work with</span>
         {ORGS.map(o => (
           <span key={o} style={{ fontFamily: 'var(--font-serif)', fontSize: 'var(--sm)', fontWeight: 700, color: 'var(--ink-muted)', opacity: 0.75 }}>{o}</span>
         ))}
@@ -638,7 +638,7 @@ function CredStrip() {
 /* ── Publications & speaking ───────────────────── */
 const PUBS = [
   { what: 'BSCS Biology: Understanding for Life', kind: 'Published curriculum · Kendall Hunt', note: 'Curriculum writer on a nationwide, NGSS-aligned high school biology program.' },
-  { what: 'Low-cost remote neuroscience labs', kind: 'Peer-reviewed article · JUNE', note: 'Journal of Undergraduate Neuroscience Education — making real experimental data accessible without a lab budget.' },
+  { what: 'Low-cost remote neuroscience labs', kind: 'Peer-reviewed article · June', note: 'Journal of Undergraduate Neuroscience Education — making real experimental data accessible without a lab budget.' },
   { what: 'NSTA articles', kind: 'Practitioner writing', note: 'Classroom-facing science teaching pieces for the National Science Teaching Association community.' },
   { what: 'OECD / DigiWise advisory', kind: 'Advisory work', note: 'Contributing to international guidance on AI literacy and digital wellbeing in education.' },
 ];
@@ -646,11 +646,11 @@ function PubsSection() {
   return (
     <div id="publications">
       <div className="section" style={{ paddingTop: 'clamp(48px,7vw,72px)', paddingBottom: 'clamp(48px,7vw,72px)' }}>
-        <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--xs)', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.1em', color: 'var(--pink)', marginBottom: '10px' }}>Publications & Consulting</p>
-        <h2 style={{ fontFamily: 'var(--font-serif)', fontWeight: 800, fontSize: 'var(--h2)', letterSpacing: '-0.02em', color: 'var(--ink)', lineHeight: 1.15, marginBottom: '28px' }}>A selection of some recent work</h2>
+        <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', fontWeight: 700, letterSpacing: '0.01em', color: 'var(--pink)', marginBottom: '10px' }}>Publications & consulting</p>
+        <h2 style={{ fontFamily: 'var(--font-serif)', fontWeight: 700, fontSize: 'var(--h2)', letterSpacing: '-0.02em', color: 'var(--ink)', lineHeight: 1.15, marginBottom: '28px' }}>A selection of some recent work</h2>
         {PUBS.map((p, i) => (
           <div key={i} style={{ display: 'flex', alignItems: 'baseline', gap: '24px', padding: '18px 0', borderBottom: i < PUBS.length - 1 ? '1px solid var(--border)' : 'none', flexWrap: 'wrap' }}>
-            <span style={{ fontFamily: 'var(--font-serif)', fontSize: 'var(--base)', color: 'var(--ink)', fontWeight: 600, flex: '1 1 260px', lineHeight: 1.4 }}>{p.what}</span>
+            <span style={{ fontFamily: 'var(--font-serif)', fontSize: 'var(--base)', color: 'var(--ink)', fontWeight: 700, flex: '1 1 260px', lineHeight: 1.4 }}>{p.what}</span>
             <span style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--xs)', color: 'var(--ink-faint)', whiteSpace: 'nowrap' }}>{p.kind}</span>
             <span style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', color: 'var(--ink-muted)', flex: '2 1 320px', lineHeight: 1.6 }}>{p.note}</span>
           </div>
@@ -667,8 +667,8 @@ function ContactSection() {
       <div style={{ background: 'var(--yellow)', padding: 'clamp(40px,6vw,64px) var(--px)' }}>
         <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '24px' }}>
           <div>
-            <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--xs)', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.1em', color: 'rgba(0,0,0,0.45)', marginBottom: '8px' }}>Let's talk</p>
-            <h2 style={{ fontFamily: 'var(--font-serif)', fontWeight: 800, fontSize: 'var(--h1)', letterSpacing: '-0.02em', color: 'var(--ink)', lineHeight: 1.1 }}>Say hello.</h2>
+            <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', fontWeight: 700, letterSpacing: '0.01em', color: 'rgba(0,0,0,0.45)', marginBottom: '8px' }}>Let's talk</p>
+            <h2 style={{ fontFamily: 'var(--font-serif)', fontWeight: 700, fontSize: 'var(--h1)', letterSpacing: '-0.02em', color: 'var(--ink)', lineHeight: 1.1 }}>Say hello.</h2>
           </div>
           <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--lg)', lineHeight: 1.7, color: 'var(--ink-muted)', maxWidth: '420px', fontWeight: 300 }}>
             If you're building a learning product and want someone who's worn many hats in education - I'd love to hear from you.
@@ -691,7 +691,7 @@ function ContactSection() {
         <div style={{ flex: '1 1 340px', background: 'var(--teal-light)', border: '1px solid var(--teal)', borderRadius: 'var(--r-xl)', padding: '32px' }}>
           <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: 'var(--h3)', fontWeight: 700, color: 'var(--teal-deeper)', marginBottom: '10px' }}>Want to connect?</h3>
           <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', lineHeight: 1.7, color: 'var(--ink-muted)', marginBottom: '20px' }}>
-            Email me if you'd like see some of my work or if you just want to make an intro!
+            Email me if you'd like to see some of my work or if you just want to make an intro!
           </p>
           <Button variant="teal" href={'mailto:' + EMAIL + '?subject=R%C3%A9sum%C3%A9%20request'}>Email me →</Button>
         </div>
