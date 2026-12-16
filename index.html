@@ -637,10 +637,11 @@ function CredStrip() {
 
 /* ── Publications & speaking ───────────────────── */
 const PUBS = [
-  { what: 'BSCS Biology: Understanding for Life', kind: 'Published curriculum · Kendall Hunt', note: 'Curriculum writer on a nationwide, NGSS-aligned high school biology program.' },
-  { what: 'Low-cost remote neuroscience labs', kind: 'Peer-reviewed article · June', note: 'Journal of Undergraduate Neuroscience Education — making real experimental data accessible without a lab budget.' },
-  { what: 'NSTA articles', kind: 'Practitioner writing', note: 'Classroom-facing science teaching pieces for the National Science Teaching Association community.' },
+  { what: 'BSCS Biology: Understanding for Life', href: 'https://bscs.org/educator_resource/bscs-biology-understanding-for-life/', kind: 'Published curriculum · Kendall Hunt', note: 'Curriculum writer on a nationwide, NGSS-aligned high school biology program.' },
+  { what: 'Low-cost remote neuroscience labs', href: 'https://www.funjournal.org/wp-content/uploads/2021/01/june-19-118.pdf', kind: 'Peer-reviewed article · June', note: 'Journal of Undergraduate Neuroscience Education — making real experimental data accessible without a lab budget.' },
+  { what: 'NSTA articles', href: 'https://cadrek12.org/resources/learning-portal-hundreds-free-digital-activities-using-models-and-probes', kind: 'Practitioner writing', note: 'Classroom-facing science teaching pieces for the National Science Teaching Association community.' },
   { what: 'OECD / DigiWise advisory', kind: 'Advisory work', note: 'Contributing to international guidance on AI literacy and digital wellbeing in education.' },
+  { what: 'AI activities for educators: hands-on exploration guide', href: 'https://knowlesteachers.org/wp-content/uploads/2025/09/Knowles-Teacher-Initiative_-AI-Activities-for-Educators.pdf', kind: 'Practitioner guide · Knowles Teacher Initiative', note: 'A hands-on guide to exploring AI activities with educators.' },
 ];
 function PubsSection() {
   return (
@@ -650,7 +651,11 @@ function PubsSection() {
         <h2 style={{ fontFamily: 'var(--font-serif)', fontWeight: 700, fontSize: 'var(--h2)', letterSpacing: '-0.02em', color: 'var(--ink)', lineHeight: 1.15, marginBottom: '28px' }}>A selection of some recent work</h2>
         {PUBS.map((p, i) => (
           <div key={i} style={{ display: 'flex', alignItems: 'baseline', gap: '24px', padding: '18px 0', borderBottom: i < PUBS.length - 1 ? '1px solid var(--border)' : 'none', flexWrap: 'wrap' }}>
-            <span style={{ fontFamily: 'var(--font-serif)', fontSize: 'var(--base)', color: 'var(--ink)', fontWeight: 700, flex: '1 1 260px', lineHeight: 1.4 }}>{p.what}</span>
+            {p.href ? (
+              <a href={p.href} target="_blank" rel="noopener noreferrer" style={{ fontFamily: 'var(--font-serif)', fontSize: 'var(--base)', color: 'var(--ink)', fontWeight: 700, flex: '1 1 260px', lineHeight: 1.4, textDecoration: 'underline', textDecorationColor: 'rgba(0,0,0,0.25)', textUnderlineOffset: '3px' }}>{p.what}</a>
+            ) : (
+              <span style={{ fontFamily: 'var(--font-serif)', fontSize: 'var(--base)', color: 'var(--ink)', fontWeight: 700, flex: '1 1 260px', lineHeight: 1.4 }}>{p.what}</span>
+            )}
             <span style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--xs)', color: 'var(--ink-faint)', whiteSpace: 'nowrap' }}>{p.kind}</span>
             <span style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', color: 'var(--ink-muted)', flex: '2 1 320px', lineHeight: 1.6 }}>{p.note}</span>
           </div>
