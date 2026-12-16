@@ -136,7 +136,7 @@ function Button({ children, variant = 'coral', size = 'md', href, onClick, type 
   const s = { sm: { fontSize: 'var(--sm)', padding: '7px 14px' }, md: { fontSize: '0.9375rem', padding: '10px 22px' }, lg: { fontSize: '1rem', padding: '13px 30px' } };
   const style = {
     display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '6px',
-    fontFamily: 'var(--font-sans)', fontWeight: 600, letterSpacing: '0.01em',
+    fontFamily: "'Short Stack', cursive", fontWeight: 600, letterSpacing: '0.01em',
     cursor: disabled ? 'not-allowed' : 'pointer', opacity: disabled ? 0.5 : 1,
     borderRadius: 'var(--r-md)', whiteSpace: 'nowrap', transition: 'background var(--fast), transform var(--fast)',
     transform: press ? 'scale(0.97)' : 'none',
@@ -173,11 +173,11 @@ function Nav() {
       <div className="stripe" />
       <nav style={{ position: 'sticky', top: 0, zIndex: 100, background: scrolled ? 'rgba(255,255,255,0.97)' : '#fff', backdropFilter: scrolled ? 'blur(12px)' : 'none', boxShadow: scrolled ? 'var(--shadow-nav)' : 'none', borderBottom: scrolled ? '1px solid var(--border-light)' : 'none', transition: 'box-shadow var(--base-ease)' }}>
         <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', padding: '0 var(--px)', height: 'var(--nav-h)', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '24px' }}>
-          <a href="#" style={{ fontFamily: 'var(--font-serif)', fontWeight: 700, fontSize: '1.25rem', color: 'var(--teal-deeper)', letterSpacing: '-0.01em' }}>Camden Hanzlick-Burton</a>
+          <a href="#" style={{ fontFamily: "'Short Stack', cursive", fontWeight: 700, fontSize: '1.25rem', color: 'var(--teal-deeper)', letterSpacing: '-0.01em' }}>Camden Hanzlick-Burton</a>
           <div style={{ display: 'flex', alignItems: 'center', gap: '28px' }}>
             <div className="nav-links" style={{ display: 'flex', alignItems: 'center', gap: '28px' }}>
               {[['Work','#work'],['Professional learning','#pl'],['Apps','#apps'],['About','#about'],['Publications','#publications']].map(([l,h]) => (
-                <a key={h} href={h} style={{ fontFamily: 'var(--font-sans)', fontSize: '0.9375rem', color: 'var(--ink-muted)', fontWeight: 500, transition: 'color var(--fast)' }}>{l}</a>
+                <a key={h} href={h} style={{ fontFamily: "'Short Stack', cursive", fontSize: '0.9375rem', color: 'var(--ink-muted)', fontWeight: 500, transition: 'color var(--fast)' }}>{l}</a>
               ))}
             </div>
             <Button variant="coral" size="sm" href="#contact">Say hello</Button>
@@ -251,8 +251,8 @@ function POVSection() {
   return (
     <div style={{ borderTop: '1px solid var(--border-light)', borderBottom: '1px solid var(--border-light)' }}>
       <div className="section" style={{ paddingTop: 'clamp(48px,7vw,72px)', paddingBottom: 'clamp(48px,7vw,72px)' }}>
-        <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', fontWeight: 700, letterSpacing: '0.01em', color: 'var(--purple)', marginBottom: '10px' }}>What I think</p>
-        <h2 style={{ fontFamily: 'var(--font-serif)', fontWeight: 700, fontSize: 'var(--h2)', letterSpacing: '-0.02em', color: 'var(--ink)', lineHeight: 1.15, marginBottom: '24px', maxWidth: '720px' }}>
+        <p style={{ fontFamily: "'Short Stack', cursive", fontSize: 'var(--sm)', fontWeight: 700, letterSpacing: '0.01em', color: 'var(--purple)', marginBottom: '10px' }}>What I think</p>
+        <h2 style={{ fontFamily: "'Short Stack', cursive", fontWeight: 700, fontSize: 'var(--h2)', letterSpacing: '-0.02em', color: 'var(--ink)', lineHeight: 1.15, marginBottom: '24px', maxWidth: '720px' }}>
           Education keeps looking for technology to solve its problems. We're asking the wrong questions.
         </h2>
         <div style={{ maxWidth: '720px', display: 'flex', flexDirection: 'column', gap: '16px' }}>
@@ -365,7 +365,7 @@ function ProjectCard({ project, colorIdx }) {
         <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap' }}>
           {project.tags.map((t, i) => <Chip key={i} color={dark} bgColor={pale}>{t}</Chip>)}
         </div>
-        <div style={{ fontFamily: 'var(--font-serif)', fontWeight: 700, fontSize: 'var(--h3)', lineHeight: 1.3, color: 'var(--ink)' }}>{project.title}</div>
+        <div style={{ fontFamily: "'Short Stack', cursive", fontWeight: 700, fontSize: 'var(--h3)', lineHeight: 1.3, color: 'var(--ink)' }}>{project.title}</div>
         <div style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--xs)', fontWeight: 600, letterSpacing: '0.01em', color: dark }}>{project.org}</div>
         <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', lineHeight: 1.65, color: 'var(--ink-muted)', margin: 0 }}>{project.description}</p>
         {open && (
@@ -392,8 +392,8 @@ function WorkSection() {
     <div id="work" style={{ borderTop: '1px solid var(--border-light)', borderBottom: '1px solid var(--border-light)', background: 'var(--gray-50)' }}>
       <div className="section">
         <div style={{ marginBottom: '16px' }}>
-          <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', fontWeight: 700, letterSpacing: '0.01em', color: 'var(--coral)', marginBottom: '10px' }}>Selected work</p>
-          <h2 style={{ fontFamily: 'var(--font-serif)', fontWeight: 700, fontSize: 'var(--h1)', lineHeight: 1.15, letterSpacing: '-0.02em', color: 'var(--ink)' }}>Learning products.</h2>
+          <p style={{ fontFamily: "'Short Stack', cursive", fontSize: 'var(--sm)', fontWeight: 700, letterSpacing: '0.01em', color: 'var(--coral)', marginBottom: '10px' }}>Selected work</p>
+          <h2 style={{ fontFamily: "'Short Stack', cursive", fontWeight: 700, fontSize: 'var(--h1)', lineHeight: 1.15, letterSpacing: '-0.02em', color: 'var(--ink)' }}>Learning products.</h2>
         </div>
         <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--base)', lineHeight: 1.7, color: 'var(--ink-muted)', maxWidth: '640px', marginBottom: '36px' }}>
           I like to sit where research, strategy, and rapid prototyping meet. Whether it's developing the strategy, coordinating budgets, digging through research, I love working from the very nascent insights to building something that scales across a network. I love working with people — who I believe are our most important asset in the work — and it's through building strong relationships and in collaboration that the following great work has arisen.
@@ -463,8 +463,8 @@ function PLSection() {
     <div id="pl" style={{ borderBottom: '1px solid var(--border-light)', position: 'relative' }}>
       <div className="section">
         <div style={{ marginBottom: '16px' }}>
-          <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', fontWeight: 700, letterSpacing: '0.01em', color: 'var(--pink)', marginBottom: '10px' }}>Professional learning</p>
-          <h2 style={{ fontFamily: 'var(--font-serif)', fontWeight: 700, fontSize: 'var(--h1)', lineHeight: 1.15, letterSpacing: '-0.02em', color: 'var(--ink)' }}>Sessions I've designed and led.</h2>
+          <p style={{ fontFamily: "'Short Stack', cursive", fontSize: 'var(--sm)', fontWeight: 700, letterSpacing: '0.01em', color: 'var(--pink)', marginBottom: '10px' }}>Professional learning</p>
+          <h2 style={{ fontFamily: "'Short Stack', cursive", fontWeight: 700, fontSize: 'var(--h1)', lineHeight: 1.15, letterSpacing: '-0.02em', color: 'var(--ink)' }}>Sessions I've designed and led.</h2>
         </div>
         <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--base)', lineHeight: 1.7, color: 'var(--ink-muted)', maxWidth: '640px', marginBottom: '36px' }}>
           A few snapshots from courses and sessions I've built and led.
@@ -537,7 +537,7 @@ function AppCard({ app, colorIdx }) {
         <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap' }}>
           {app.tags.map((t, i) => <Chip key={i} color={dark} bgColor={pale}>{t}</Chip>)}
         </div>
-        <div style={{ fontFamily: 'var(--font-serif)', fontWeight: 700, fontSize: 'var(--h3)', lineHeight: 1.3, color: 'var(--ink)' }}>{app.title}</div>
+        <div style={{ fontFamily: "'Short Stack', cursive", fontWeight: 700, fontSize: 'var(--h3)', lineHeight: 1.3, color: 'var(--ink)' }}>{app.title}</div>
         <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', lineHeight: 1.65, color: 'var(--ink-muted)', margin: 0 }}>{app.description}</p>
         <div style={{ display: 'flex', gap: '16px', marginTop: 'auto', paddingTop: '4px', fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', fontWeight: 600 }}>
           <a href={app.live} target="_blank" rel="noopener noreferrer" style={{ color: dark }}>Open the app →</a>
@@ -553,8 +553,8 @@ function AppsSection() {
     <div id="apps" style={{ borderBottom: '1px solid var(--border-light)', background: 'var(--gray-50)' }}>
       <div className="section">
         <div style={{ marginBottom: '16px' }}>
-          <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', fontWeight: 700, letterSpacing: '0.01em', color: 'var(--orange-dark)', marginBottom: '10px' }}>Side projects</p>
-          <h2 style={{ fontFamily: 'var(--font-serif)', fontWeight: 700, fontSize: 'var(--h1)', lineHeight: 1.15, letterSpacing: '-0.02em', color: 'var(--ink)' }}>Apps I've built.</h2>
+          <p style={{ fontFamily: "'Short Stack', cursive", fontSize: 'var(--sm)', fontWeight: 700, letterSpacing: '0.01em', color: 'var(--orange-dark)', marginBottom: '10px' }}>Side projects</p>
+          <h2 style={{ fontFamily: "'Short Stack', cursive", fontWeight: 700, fontSize: 'var(--h1)', lineHeight: 1.15, letterSpacing: '-0.02em', color: 'var(--ink)' }}>Apps I've built.</h2>
         </div>
         <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--base)', lineHeight: 1.7, color: 'var(--ink-muted)', maxWidth: '640px', marginBottom: '36px' }}>
           Small, working tools and games I build for classrooms and game nights. Each one is live and the code is open.
@@ -581,8 +581,8 @@ function AboutSection() {
       <div className="section">
         <div className="about-grid" style={{ display: 'flex', gap: '64px', flexWrap: 'wrap', alignItems: 'flex-start' }}>
           <div style={{ flex: '1 1 340px', minWidth: 0 }}>
-            <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', fontWeight: 700, letterSpacing: '0.01em', color: 'var(--yellow)', marginBottom: '14px' }}>About</p>
-            <h2 style={{ fontFamily: 'var(--font-serif)', fontWeight: 700, fontSize: 'var(--h1)', lineHeight: 1.15, letterSpacing: '-0.02em', color: '#fff', marginBottom: '24px' }}>I like to build for where we're going, not where we are</h2>
+            <p style={{ fontFamily: "'Short Stack', cursive", fontSize: 'var(--sm)', fontWeight: 700, letterSpacing: '0.01em', color: 'var(--yellow)', marginBottom: '14px' }}>About</p>
+            <h2 style={{ fontFamily: "'Short Stack', cursive", fontWeight: 700, fontSize: 'var(--h1)', lineHeight: 1.15, letterSpacing: '-0.02em', color: '#fff', marginBottom: '24px' }}>I like to build for where we're going, not where we are</h2>
             <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--lg)', lineHeight: 1.75, color: 'rgba(255,255,255,0.85)', marginBottom: '18px', fontWeight: 300 }}>
               I started as a classroom teacher, teaching STEM in a large, suburban public school district. Feeling like I was missing working with students at the margins, I became a founding teacher at a brand-new charter school in Seattle, with an incredibly diverse team of educators, leaders, and students.  From there I was a founding member of our network's Learning Experience Team, helping build sustainable, personalized learning for every school in the network. Along the way, I've written curriculum for small EdTech companies to large textbook publishers. I've had the chance to hone my design and leadership skills across many organizations. At Digital Promise, I've had the opportunity to both coach principals, teachers, and school leaders directly, and now I get to lead a team developing innovative products. I believe every step along my journey has helped ground me as a learner-centered practitioner, someone who always brings those we're designing for into the room.
             </p>
@@ -605,7 +605,7 @@ function AboutSection() {
             {skills.map((s, i) => (
               <div key={s.label} style={{ background: 'rgba(255,255,255,0.07)', borderRadius: 'var(--r-lg)', padding: '20px', border: '1px solid rgba(255,255,255,0.12)', backdropFilter: 'blur(4px)', gridColumn: i === skills.length - 1 ? '1 / -1' : 'auto' }}>
                 <div style={{ width: '28px', height: '4px', background: s.color, borderRadius: '2px', marginBottom: '14px' }} />
-                <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: '1rem', fontWeight: 700, color: '#fff', marginBottom: '7px', lineHeight: 1.3 }}>{s.label}</h3>
+                <h3 style={{ fontFamily: "'Short Stack', cursive", fontSize: '1rem', fontWeight: 700, color: '#fff', marginBottom: '7px', lineHeight: 1.3 }}>{s.label}</h3>
                 <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', color: 'rgba(255,255,255,0.6)', margin: 0, lineHeight: 1.6 }}>{s.desc}</p>
               </div>
             ))}
@@ -647,8 +647,8 @@ function PubsSection() {
   return (
     <div id="publications">
       <div className="section" style={{ paddingTop: 'clamp(48px,7vw,72px)', paddingBottom: 'clamp(48px,7vw,72px)' }}>
-        <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', fontWeight: 700, letterSpacing: '0.01em', color: 'var(--pink)', marginBottom: '10px' }}>Publications & consulting</p>
-        <h2 style={{ fontFamily: 'var(--font-serif)', fontWeight: 700, fontSize: 'var(--h2)', letterSpacing: '-0.02em', color: 'var(--ink)', lineHeight: 1.15, marginBottom: '28px' }}>A selection of some recent work</h2>
+        <p style={{ fontFamily: "'Short Stack', cursive", fontSize: 'var(--sm)', fontWeight: 700, letterSpacing: '0.01em', color: 'var(--pink)', marginBottom: '10px' }}>Publications & consulting</p>
+        <h2 style={{ fontFamily: "'Short Stack', cursive", fontWeight: 700, fontSize: 'var(--h2)', letterSpacing: '-0.02em', color: 'var(--ink)', lineHeight: 1.15, marginBottom: '28px' }}>A selection of some recent work</h2>
         {PUBS.map((p, i) => (
           <div key={i} style={{ display: 'flex', alignItems: 'baseline', gap: '24px', padding: '18px 0', borderBottom: i < PUBS.length - 1 ? '1px solid var(--border)' : 'none', flexWrap: 'wrap' }}>
             {p.href ? (
@@ -672,8 +672,8 @@ function ContactSection() {
       <div style={{ background: 'var(--yellow)', padding: 'clamp(40px,6vw,64px) var(--px)' }}>
         <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '24px' }}>
           <div>
-            <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', fontWeight: 700, letterSpacing: '0.01em', color: 'rgba(0,0,0,0.45)', marginBottom: '8px' }}>Let's talk</p>
-            <h2 style={{ fontFamily: 'var(--font-serif)', fontWeight: 700, fontSize: 'var(--h1)', letterSpacing: '-0.02em', color: 'var(--ink)', lineHeight: 1.1 }}>Say hello.</h2>
+            <p style={{ fontFamily: "'Short Stack', cursive", fontSize: 'var(--sm)', fontWeight: 700, letterSpacing: '0.01em', color: 'rgba(0,0,0,0.45)', marginBottom: '8px' }}>Let's talk</p>
+            <h2 style={{ fontFamily: "'Short Stack', cursive", fontWeight: 700, fontSize: 'var(--h1)', letterSpacing: '-0.02em', color: 'var(--ink)', lineHeight: 1.1 }}>Say hello.</h2>
           </div>
           <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--lg)', lineHeight: 1.7, color: 'var(--ink-muted)', maxWidth: '420px', fontWeight: 300 }}>
             If you're building a learning product and want someone who's worn many hats in education - I'd love to hear from you.
@@ -682,7 +682,7 @@ function ContactSection() {
       </div>
       <div className="contact-grid" style={{ padding: 'clamp(48px,8vw,80px) var(--px)', maxWidth: 'var(--max-w)', margin: '0 auto', display: 'flex', gap: '48px', flexWrap: 'wrap', alignItems: 'flex-start' }}>
         <div style={{ flex: '1 1 280px' }}>
-          <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: 'var(--h3)', fontWeight: 700, color: 'var(--ink)', marginBottom: '16px' }}>Find me here</h3>
+          <h3 style={{ fontFamily: "'Short Stack', cursive", fontSize: 'var(--h3)', fontWeight: 700, color: 'var(--ink)', marginBottom: '16px' }}>Find me here</h3>
           {[['Email', EMAIL, 'mailto:' + EMAIL], ['LinkedIn', 'linkedin.com/in/camdenhanzlickburton', LINKEDIN]].map(([l, v, h]) => (
             <div key={l} style={{ marginBottom: '14px' }}>
               <span style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', color: 'var(--ink-faint)', display: 'block', marginBottom: '2px' }}>{l}</span>
@@ -694,7 +694,7 @@ function ContactSection() {
           </div>
         </div>
         <div style={{ flex: '1 1 340px', background: 'var(--teal-light)', border: '1px solid var(--teal)', borderRadius: 'var(--r-xl)', padding: '32px' }}>
-          <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: 'var(--h3)', fontWeight: 700, color: 'var(--teal-deeper)', marginBottom: '10px' }}>Want to connect?</h3>
+          <h3 style={{ fontFamily: "'Short Stack', cursive", fontSize: 'var(--h3)', fontWeight: 700, color: 'var(--teal-deeper)', marginBottom: '10px' }}>Want to connect?</h3>
           <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', lineHeight: 1.7, color: 'var(--ink-muted)', marginBottom: '20px' }}>
             Email me if you'd like to see some of my work or if you just want to make an intro!
           </p>
