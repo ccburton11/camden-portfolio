@@ -207,7 +207,7 @@ function Hero() {
           <div style={{ fontFamily: "'Sniglet', cursive", fontWeight: 400, fontSize: 'calc(var(--display) * 0.55)', lineHeight: 1.15, letterSpacing: '-0.025em', color: 'var(--teal-dark)', marginBottom: '28px' }}>
            Teacher, leader, builder!
           </div>
-          <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--lg)', lineHeight: 1.75, color: 'var(--ink-muted)', maxWidth: '620px', marginBottom: '44px', fontWeight: 300 }}>
+          <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--lg)', lineHeight: 1.75, color: 'var(--ink-muted)', maxWidth: '620px', marginBottom: '44px' }}>
             I'm a PMP-certified product manager and learning leader who brings classroom, project management, and curriculum development experience to products — always while keeping the learner at the center from prototype to scale.
           </p>
           <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap' }}>
@@ -258,12 +258,12 @@ function POVSection() {
   return (
     <div style={{ borderTop: '1px solid var(--border-light)', borderBottom: '1px solid var(--border-light)' }}>
       <div className="section" style={{ paddingTop: 'clamp(48px,7vw,72px)', paddingBottom: 'clamp(48px,7vw,72px)' }}>
-        <p style={{ fontFamily: "'Sniglet', cursive", fontSize: 'var(--sm)', fontWeight: 400, letterSpacing: '0.01em', color: 'var(--purple)', marginBottom: '10px' }}>What I think</p>
+        <p style={{ fontFamily: "'Sniglet', cursive", fontSize: 'var(--lg)', fontWeight: 400, letterSpacing: '0.01em', color: 'var(--purple)', marginBottom: '10px' }}>What I think</p>
         <h2 style={{ fontFamily: "'Sniglet', cursive", fontWeight: 400, fontSize: 'var(--h2)', letterSpacing: '-0.02em', color: 'var(--ink)', lineHeight: 1.15, marginBottom: '24px', maxWidth: '720px' }}>
           Education keeps looking for technology to solve its problems. We're asking the wrong questions.
         </h2>
         <div style={{ maxWidth: '720px', display: 'flex', flexDirection: 'column', gap: '16px' }}>
-          <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--lg)', lineHeight: 1.75, color: 'var(--ink-muted)', fontWeight: 300 }}>
+          <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--lg)', lineHeight: 1.75, color: 'var(--ink-muted)' }}>
             First it was bridging the digital divide — getting devices and access to the students who needed them most, and helping teachers and school leaders actually use that access well. Then it was screen time and digital wellness. Now it's AI, and we're back to the same worry: what is this technology doing to kids?
           </p>
           <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--lg)', lineHeight: 1.75, color: 'var(--ink-muted)' }}>
@@ -399,7 +399,7 @@ function WorkSection() {
     <div id="work" style={{ borderTop: '1px solid var(--border-light)', borderBottom: '1px solid var(--border-light)', background: 'var(--gray-50)' }}>
       <div className="section">
         <div style={{ marginBottom: '16px' }}>
-          <p style={{ fontFamily: "'Sniglet', cursive", fontSize: 'var(--sm)', fontWeight: 400, letterSpacing: '0.01em', color: 'var(--coral)', marginBottom: '10px' }}>Selected work</p>
+          <p style={{ fontFamily: "'Sniglet', cursive", fontSize: 'var(--lg)', fontWeight: 400, letterSpacing: '0.01em', color: 'var(--coral)', marginBottom: '10px' }}>Selected work</p>
           <h2 style={{ fontFamily: "'Sniglet', cursive", fontWeight: 400, fontSize: 'var(--h1)', lineHeight: 1.15, letterSpacing: '-0.02em', color: 'var(--ink)' }}>Learning products.</h2>
         </div>
         <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--base)', lineHeight: 1.7, color: 'var(--ink-muted)', maxWidth: '640px', marginBottom: '36px' }}>
@@ -470,7 +470,7 @@ function PLSection() {
     <div id="pl" style={{ borderBottom: '1px solid var(--border-light)', position: 'relative' }}>
       <div className="section">
         <div style={{ marginBottom: '16px' }}>
-          <p style={{ fontFamily: "'Sniglet', cursive", fontSize: 'var(--sm)', fontWeight: 400, letterSpacing: '0.01em', color: 'var(--pink)', marginBottom: '10px' }}>Professional learning</p>
+          <p style={{ fontFamily: "'Sniglet', cursive", fontSize: 'var(--lg)', fontWeight: 400, letterSpacing: '0.01em', color: 'var(--pink)', marginBottom: '10px' }}>Professional learning</p>
           <h2 style={{ fontFamily: "'Sniglet', cursive", fontWeight: 400, fontSize: 'var(--h1)', lineHeight: 1.15, letterSpacing: '-0.02em', color: 'var(--ink)' }}>Sessions I've designed and led.</h2>
         </div>
         <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--base)', lineHeight: 1.7, color: 'var(--ink-muted)', maxWidth: '640px', marginBottom: '36px' }}>
@@ -524,7 +524,7 @@ const APPS = [
   },
   {
     title: 'Game night buzzer',
-    description: 'A phone buzzer for trivia nights, with a host view, team colors, and live scores.',
+    description: 'A phone buzzer for trivia nights, with a host view, team colors, and live scores. Updated with J! Archive integration to bring in real Jeopardy! clues.',
     tags: ['Game', 'Mobile web'],
     live: 'https://ccburton11.github.io/fun-projects/game-night-buzzer/',
     code: 'https://github.com/ccburton11/fun-projects',
@@ -560,7 +560,7 @@ function AppsSection() {
     <div id="apps" style={{ borderBottom: '1px solid var(--border-light)', background: 'var(--gray-50)' }}>
       <div className="section">
         <div style={{ marginBottom: '16px' }}>
-          <p style={{ fontFamily: "'Sniglet', cursive", fontSize: 'var(--sm)', fontWeight: 400, letterSpacing: '0.01em', color: 'var(--orange-dark)', marginBottom: '10px' }}>Side projects</p>
+          <p style={{ fontFamily: "'Sniglet', cursive", fontSize: 'var(--lg)', fontWeight: 400, letterSpacing: '0.01em', color: 'var(--orange-dark)', marginBottom: '10px' }}>Side projects</p>
           <h2 style={{ fontFamily: "'Sniglet', cursive", fontWeight: 400, fontSize: 'var(--h1)', lineHeight: 1.15, letterSpacing: '-0.02em', color: 'var(--ink)' }}>Apps I've built.</h2>
         </div>
         <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--base)', lineHeight: 1.7, color: 'var(--ink-muted)', maxWidth: '640px', marginBottom: '36px' }}>
@@ -588,9 +588,9 @@ function AboutSection() {
       <div className="section">
         <div className="about-grid" style={{ display: 'flex', gap: '64px', flexWrap: 'wrap', alignItems: 'flex-start' }}>
           <div style={{ flex: '1 1 340px', minWidth: 0 }}>
-            <p style={{ fontFamily: "'Sniglet', cursive", fontSize: 'var(--sm)', fontWeight: 400, letterSpacing: '0.01em', color: 'var(--yellow)', marginBottom: '14px' }}>About</p>
+            <p style={{ fontFamily: "'Sniglet', cursive", fontSize: 'var(--lg)', fontWeight: 400, letterSpacing: '0.01em', color: 'var(--yellow)', marginBottom: '14px' }}>About</p>
             <h2 style={{ fontFamily: "'Sniglet', cursive", fontWeight: 400, fontSize: 'var(--h1)', lineHeight: 1.15, letterSpacing: '-0.02em', color: '#fff', marginBottom: '24px' }}>I like to build for where we're going, not where we are</h2>
-            <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--lg)', lineHeight: 1.75, color: 'rgba(255,255,255,0.85)', marginBottom: '18px', fontWeight: 300 }}>
+            <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--lg)', lineHeight: 1.75, color: 'rgba(255,255,255,0.85)', marginBottom: '18px' }}>
               I started as a classroom teacher, teaching STEM in a large, suburban public school district. Feeling like I was missing working with students at the margins, I became a founding teacher at a brand-new charter school in Seattle, with an incredibly diverse team of educators, leaders, and students.  From there I was a founding member of our network's Learning Experience Team, helping build sustainable, personalized learning for every school in the network. Along the way, I've written curriculum for small EdTech companies to large textbook publishers. I've had the chance to hone my design and leadership skills across many organizations. At Digital Promise, I've had the opportunity to both coach principals, teachers, and school leaders directly, and now I get to lead a team developing innovative products. I believe every step along my journey has helped ground me as a learner-centered practitioner, someone who always brings those we're designing for into the room.
             </p>
             <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--base)', lineHeight: 1.75, color: 'rgba(255,255,255,0.7)', marginBottom: '18px' }}>
@@ -654,7 +654,7 @@ function PubsSection() {
   return (
     <div id="publications">
       <div className="section" style={{ paddingTop: 'clamp(48px,7vw,72px)', paddingBottom: 'clamp(48px,7vw,72px)' }}>
-        <p style={{ fontFamily: "'Sniglet', cursive", fontSize: 'var(--sm)', fontWeight: 400, letterSpacing: '0.01em', color: 'var(--pink)', marginBottom: '10px' }}>Publications & consulting</p>
+        <p style={{ fontFamily: "'Sniglet', cursive", fontSize: 'var(--lg)', fontWeight: 400, letterSpacing: '0.01em', color: 'var(--pink)', marginBottom: '10px' }}>Publications & consulting</p>
         <h2 style={{ fontFamily: "'Sniglet', cursive", fontWeight: 400, fontSize: 'var(--h2)', letterSpacing: '-0.02em', color: 'var(--ink)', lineHeight: 1.15, marginBottom: '28px' }}>A selection of some recent work</h2>
         {PUBS.map((p, i) => (
           <div key={i} style={{ display: 'flex', alignItems: 'baseline', gap: '24px', padding: '18px 0', borderBottom: i < PUBS.length - 1 ? '1px solid var(--border)' : 'none', flexWrap: 'wrap' }}>
@@ -679,10 +679,10 @@ function ContactSection() {
       <div style={{ background: 'var(--yellow)', padding: 'clamp(40px,6vw,64px) var(--px)' }}>
         <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '24px' }}>
           <div>
-            <p style={{ fontFamily: "'Sniglet', cursive", fontSize: 'var(--sm)', fontWeight: 400, letterSpacing: '0.01em', color: 'rgba(0,0,0,0.45)', marginBottom: '8px' }}>Let's talk</p>
+            <p style={{ fontFamily: "'Sniglet', cursive", fontSize: 'var(--lg)', fontWeight: 400, letterSpacing: '0.01em', color: 'rgba(0,0,0,0.45)', marginBottom: '8px' }}>Let's talk</p>
             <h2 style={{ fontFamily: "'Sniglet', cursive", fontWeight: 400, fontSize: 'var(--h1)', letterSpacing: '-0.02em', color: 'var(--ink)', lineHeight: 1.1 }}>Say hello.</h2>
           </div>
-          <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--lg)', lineHeight: 1.7, color: 'var(--ink-muted)', maxWidth: '420px', fontWeight: 300 }}>
+          <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--lg)', lineHeight: 1.7, color: 'var(--ink-muted)', maxWidth: '420px' }}>
             If you're building a learning product and want someone who's worn many hats in education - I'd love to hear from you.
           </p>
         </div>
