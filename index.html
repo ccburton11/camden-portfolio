@@ -510,6 +510,13 @@ function PLSection() {
 /* ── Apps I've built ───────────────────────────── */
 const APPS = [
   {
+    title: 'AI screener prototype',
+    description: 'A prototype role-based screener: short workplace scenarios whose answers become school-level scores on four domains. It runs entirely in the browser and stores nothing currently (for demonstration purposes).',
+    tags: ['Prototype', 'Assessment', 'Privacy-first'],
+    live: 'https://ccburton11.github.io/AI-screener-prototype/',
+    code: 'https://github.com/ccburton11/AI-screener-prototype',
+  },
+  {
     title: 'Random group generator',
     description: 'Paste a class roster and get random, evenly sized groups. Students flagged with the same code are never placed together. A web rebuild of a Python script I wrote at a Code Camp in 2014.',
     tags: ['Classroom tool', 'JavaScript', 'Privacy-first'],
@@ -683,7 +690,7 @@ function ContactSection() {
         <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '24px' }}>
           <div>
             <p style={{ fontFamily: "'Sniglet', cursive", fontSize: 'var(--lg)', fontWeight: 400, letterSpacing: '0.01em', color: 'rgba(0,0,0,0.45)', marginBottom: '8px' }}>Let's talk</p>
-            <h2 style={{ fontFamily: "'Sniglet', cursive", fontWeight: 400, fontSize: 'var(--h1)', letterSpacing: '-0.02em', color: 'var(--ink)', lineHeight: 1.1 }}>Say hello.</h2>
+            <h2 style={{ fontFamily: "'Sniglet', cursive", fontWeight: 400, fontSize: 'var(--h1)', letterSpacing: '-0.02em', color: 'var(--ink)', lineHeight: 1.1 }}><a href={'mailto:' + EMAIL} style={{ color: 'inherit', textDecoration: 'none' }}>Say hello.</a></h2>
           </div>
           <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--lg)', lineHeight: 1.7, color: 'var(--ink-muted)', maxWidth: '420px' }}>
             If you're building a learning product and want someone who's worn many hats in education - I'd love to hear from you.
