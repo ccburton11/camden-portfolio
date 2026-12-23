@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&family=Short+Stack&family=Sniglet:wght@400;800&display=swap" rel="stylesheet">
+<script data-goatcounter="https://ccburton11.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script crossorigin src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
 <script crossorigin src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
 <script crossorigin src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.5/babel.min.js"></script>
@@ -155,7 +156,7 @@ function Button({ children, variant = 'coral', size = 'md', href, onClick, type 
     onMouseEnter: () => setHov(true), onMouseLeave: () => { setHov(false); setPress(false); },
     onMouseDown: () => setPress(true), onMouseUp: () => setPress(false),
   };
-  if (href) return <a href={href} style={style} {...h}>{children}</a>;
+  if (href) return <a href={href} style={style} {...h} data-goatcounter-click={typeof children === 'string' ? children : 'button'}>{children}</a>;
   return <button type={type} style={style} disabled={disabled} onClick={onClick} {...h}>{children}</button>;
 }
 
@@ -185,7 +186,7 @@ function Nav() {
           <div style={{ display: 'flex', alignItems: 'center', gap: '28px' }}>
             <div className="nav-links" style={{ display: 'flex', alignItems: 'center', gap: '28px' }}>
               {[['Work','#work'],['Professional learning','#pl'],['Apps','#apps'],['About','#about'],['Publications','#publications']].map(([l,h]) => (
-                <a key={h} href={h} className="nav-link" style={{ fontFamily: "'Sniglet', cursive", fontSize: '0.9375rem', color: 'var(--ink-muted)', fontWeight: 400, whiteSpace: 'nowrap', transition: 'color var(--fast)' }}>{l}</a>
+                <a key={h} href={h} className="nav-link" data-goatcounter-click={'nav: ' + l} style={{ fontFamily: "'Sniglet', cursive", fontSize: '0.9375rem', color: 'var(--ink-muted)', fontWeight: 400, whiteSpace: 'nowrap', transition: 'color var(--fast)' }}>{l}</a>
               ))}
             </div>
             <Button variant="coral" size="sm" href="#contact">Say hello</Button>
@@ -555,8 +556,8 @@ function AppCard({ app, colorIdx }) {
         <div style={{ fontFamily: "'Sniglet', cursive", fontWeight: 400, fontSize: 'var(--h3)', lineHeight: 1.3, color: 'var(--ink)' }}>{app.title}</div>
         <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', lineHeight: 1.65, color: 'var(--ink-muted)', margin: 0 }}>{app.description}</p>
         <div style={{ display: 'flex', gap: '16px', marginTop: 'auto', paddingTop: '4px', fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', fontWeight: 600 }}>
-          <a href={app.live} target="_blank" rel="noopener noreferrer" style={{ color: dark }}>Open the app →</a>
-          <a href={app.code} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--ink-faint)' }}>Code on GitHub</a>
+          <a href={app.live} data-goatcounter-click={'app live: ' + app.title} target="_blank" rel="noopener noreferrer" style={{ color: dark }}>Open the app →</a>
+          <a href={app.code} data-goatcounter-click={'app code: ' + app.title} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--ink-faint)' }}>Code on GitHub</a>
         </div>
       </div>
     </div>
@@ -608,7 +609,7 @@ function AboutSection() {
               What I believe I'm best at, more than any single product, is figuring out what matters most and building consensus. I'm great at reading how other stakeholders (internal and external) are feeling and can help ask the right questions that keep us moving forward. I am a people-first individual, anyone who has ever known me knows I love to connect with people and I put an incredibly high emphasis on relationships. I make sure the people I work with and lead have the tools, knowledge, and capacity to perform at their very best - it's a proven way that leads to the best product.
             </p>
             <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--base)', lineHeight: 1.75, color: 'rgba(255,255,255,0.7)', marginBottom: '36px' }}>
-              On the side...I also host a science podcast — <a href="https://open.spotify.com/show/3gMGvrPmR1gBlFySwXg9vX" target="_blank" rel="noopener" style={{ color: 'var(--yellow)', fontWeight: 600, textDecoration: 'none', borderBottom: '1px solid rgba(255, 214, 0, 0.4)' }}>Don't Pee on Your Leg and Other Scientific Misconceptions</a> and I'm a professional improv comedian! I believe both have made me a great communicator, designer, and have helped me live out my life-long core value: always be learning! 
+              On the side...I also host a science podcast — <a href="https://open.spotify.com/show/3gMGvrPmR1gBlFySwXg9vX" data-goatcounter-click="podcast: spotify (text link)" target="_blank" rel="noopener" style={{ color: 'var(--yellow)', fontWeight: 600, textDecoration: 'none', borderBottom: '1px solid rgba(255, 214, 0, 0.4)' }}>Don't Pee on Your Leg and Other Scientific Misconceptions</a> and I'm a professional improv comedian! I believe both have made me a great communicator, designer, and have helped me live out my life-long core value: always be learning! 
             </p>
             <Button variant="yellow" href="#contact">Work with me</Button>
           </div>
@@ -626,7 +627,7 @@ function AboutSection() {
             ))}
             </div>
             <div style={{ marginTop: '24px', borderRadius: 'var(--r-lg)', overflow: 'hidden', border: '1px solid rgba(255,255,255,0.12)', height: '450px' }}>
-              <a href="https://open.spotify.com/show/3gMGvrPmR1gBlFySwXg9vX" target="_blank" rel="noopener noreferrer" style={{ display: 'block', width: '100%', height: '100%' }}>
+              <a href="https://open.spotify.com/show/3gMGvrPmR1gBlFySwXg9vX" data-goatcounter-click="podcast: spotify (cover)" target="_blank" rel="noopener noreferrer" style={{ display: 'block', width: '100%', height: '100%' }}>
                 <img src="https://i.scdn.co/image/ab6765630000ba8ad2184e82a8f776ea7ec4015b" alt="Don't Pee on Your Leg podcast cover, listen on Spotify" style={{ width: '100%', height: '100%', objectFit: 'contain', display: 'block' }} />
               </a>
             </div>
@@ -669,7 +670,7 @@ function PubsSection() {
         {PUBS.map((p, i) => (
           <div key={i} className="pub-row" style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 0.9fr) minmax(0, 1.3fr)', alignItems: 'baseline', columnGap: '24px', rowGap: '6px', padding: '18px 0', borderBottom: i < PUBS.length - 1 ? '1px solid var(--border)' : 'none' }}>
             {p.href ? (
-              <a href={p.href} target="_blank" rel="noopener noreferrer" style={{ fontFamily: 'var(--font-serif)', fontSize: 'var(--base)', color: 'var(--ink)', fontWeight: 700, flex: '1 1 260px', lineHeight: 1.4, textDecoration: 'underline', textDecorationColor: 'rgba(0,0,0,0.25)', textUnderlineOffset: '3px' }}>{p.what}</a>
+              <a href={p.href} data-goatcounter-click={'publication: ' + p.what} target="_blank" rel="noopener noreferrer" style={{ fontFamily: 'var(--font-serif)', fontSize: 'var(--base)', color: 'var(--ink)', fontWeight: 700, flex: '1 1 260px', lineHeight: 1.4, textDecoration: 'underline', textDecorationColor: 'rgba(0,0,0,0.25)', textUnderlineOffset: '3px' }}>{p.what}</a>
             ) : (
               <span style={{ fontFamily: 'var(--font-serif)', fontSize: 'var(--base)', color: 'var(--ink)', fontWeight: 700, flex: '1 1 260px', lineHeight: 1.4 }}>{p.what}</span>
             )}
@@ -690,7 +691,7 @@ function ContactSection() {
         <div style={{ maxWidth: 'var(--max-w)', margin: '0 auto', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '24px' }}>
           <div>
             <p style={{ fontFamily: "'Sniglet', cursive", fontSize: 'var(--lg)', fontWeight: 400, letterSpacing: '0.01em', color: 'rgba(0,0,0,0.45)', marginBottom: '8px' }}>Let's talk</p>
-            <h2 style={{ fontFamily: "'Sniglet', cursive", fontWeight: 400, fontSize: 'var(--h1)', letterSpacing: '-0.02em', color: 'var(--ink)', lineHeight: 1.1 }}><a href={'mailto:' + EMAIL} style={{ color: 'inherit', textDecoration: 'none' }}>Say hello.</a></h2>
+            <h2 style={{ fontFamily: "'Sniglet', cursive", fontWeight: 400, fontSize: 'var(--h1)', letterSpacing: '-0.02em', color: 'var(--ink)', lineHeight: 1.1 }}><a href={'mailto:' + EMAIL} data-goatcounter-click="contact: say hello heading" style={{ color: 'inherit', textDecoration: 'none' }}>Say hello.</a></h2>
           </div>
           <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--lg)', lineHeight: 1.7, color: 'var(--ink-muted)', maxWidth: '420px' }}>
             If you're building a learning product and want someone who's worn many hats in education - I'd love to hear from you.
@@ -703,7 +704,7 @@ function ContactSection() {
           {[['Email', EMAIL, 'mailto:' + EMAIL], ['LinkedIn', 'linkedin.com/in/camdenhanzlickburton', LINKEDIN]].map(([l, v, h]) => (
             <div key={l} style={{ marginBottom: '14px' }}>
               <span style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--sm)', color: 'var(--ink-faint)', display: 'block', marginBottom: '2px' }}>{l}</span>
-              <a href={h} target={l === 'LinkedIn' ? '_blank' : undefined} rel="noopener" style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--base)', color: 'var(--coral)', fontWeight: 500 }}>{v}</a>
+              <a href={h} data-goatcounter-click={'contact: ' + l} target={l === 'LinkedIn' ? '_blank' : undefined} rel="noopener" style={{ fontFamily: 'var(--font-sans)', fontSize: 'var(--base)', color: 'var(--coral)', fontWeight: 500 }}>{v}</a>
             </div>
           ))}
           <div style={{ display: 'flex', gap: '8px', marginTop: '32px', flexWrap: 'wrap' }}>
